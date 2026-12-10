@@ -70,7 +70,7 @@ function About() {
         </div>
         <div className="col-5">
           <img
-            src="image\LeaveHome\Aboutman.png"
+            src="/image/LeaveHome/Aboutman.png"
             style={{ width: "110%" }}
             className="Abour-image"
           />
@@ -79,7 +79,7 @@ function About() {
       <div className="row">
         <div className="col-5 My-skills-about">
           <span className="fs-2 mt-0 mb-0">
-            <img src="image\LeaveHome\Reket.png" style={{ width: "13%" }} />
+            <img src="/image/LeaveHome/Reket.png" style={{ width: "13%" }} />
             Skills
           </span>
 
@@ -88,21 +88,21 @@ function About() {
               type="button"
               className="btn btn-outline-light btn-outline-light-about"
             >
-              <img src="image\LeaveHome\image.png" style={{ width: "30%" }} />
+              <img src="/image/LeaveHome/image.png" style={{ width: "30%" }} />
               HTML5
             </button>
             <button
               type="button"
               className="btn btn-outline-light btn-outline-light-about"
             >
-              <img src="image\LeaveHome\css.png" style={{ width: "30%" }} />
+              <img src="/image/LeaveHome/css.png" style={{ width: "30%" }} />
               CSS3
             </button>
             <button
               type="button"
               className="btn btn-outline-light btn-outline-light-about"
             >
-              <img src="image\LeaveHome\js.png" style={{ width: "30%" }} />
+              <img src="/image/LeaveHome/js.png" style={{ width: "30%" }} />
               JavaScript
             </button>
           </div>
@@ -111,21 +111,21 @@ function About() {
               type="button"
               className="btn btn-outline-light btn-outline-light-about"
             >
-              <img src="image\LeaveHome\react.png" style={{ width: "30%" }} />
+              <img src="/image/LeaveHome/react.png" style={{ width: "30%" }} />
               React.js
             </button>
             <button
               type="button"
               className="btn btn-outline-light btn-outline-light-about"
             >
-              <img src="image\LeaveHome\node.png" style={{ width: "30%" }} />
+              <img src="/image/LeaveHome/node.png" style={{ width: "30%" }} />
               Node.js
             </button>
             <button
               type="button"
               className="btn btn-outline-light btn-outline-light-about"
             >
-              <img src="image\LeaveHome\express.png" style={{ width: "30%" }} />
+              <img src="/image/LeaveHome/express.png" style={{ width: "30%" }} />
               Express.js
             </button>
           </div>
@@ -134,7 +134,7 @@ function About() {
               type="button"
               className="btn btn-outline-light btn-outline-light-about"
             >
-              <img src="image\LeaveHome\mongoDb.png" style={{ width: "28%" }} />
+              <img src="/image/LeaveHome/mongoDb.png" style={{ width: "28%" }} />
               MongoDB
             </button>
             <button
@@ -142,7 +142,7 @@ function About() {
               className=" MongoDB-Atlas btn btn-outline-light btn-outline-light-about"
             >
               <img
-                src="image\LeaveHome\momgoDB alter.png"
+                src="/image/LeaveHome/momgoDB alter.png"
                 style={{ width: "30%" }}
               />
               MongoDB Atlas
@@ -152,7 +152,7 @@ function About() {
               className="btn btn-outline-light btn-outline-light-about "
             >
               <img
-                src="image\LeaveHome\github.png"
+                src="/image/LeaveHome/github.png"
                 style={{ width: "30%", padding: "0" }}
               />
               Git & GitHub
@@ -163,21 +163,21 @@ function About() {
               type="button"
               className="btn btn-outline-light btn-outline-light-about"
             >
-              <img src="image\LeaveHome\restAPI.png" style={{ width: "30%" }} />
+              <img src="/image/LeaveHome/restAPI.png" style={{ width: "30%" }} />
               REST APIs
             </button>
             <button
               type="button"
               className="btn btn-outline-light btn-outline-light-about"
             >
-              <img src="image\LeaveHome\MERN.png" style={{ width: "30%" }} />
+              <img src="/image/LeaveHome/MERN.png" style={{ width: "30%" }} />
               MERN Stack
             </button>
             <button
               type="button"
               className="btn btn-outline-light btn-outline-light-about"
             >
-              <img src="image\LeaveHome\Taminal.png" style={{ width: "30%" }} />
+              <img src="/image/LeaveHome/Taminal.png" style={{ width: "30%" }} />
               Tailwind CSS
             </button>
           </div>
