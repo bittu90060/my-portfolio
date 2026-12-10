@@ -1,18 +1,9 @@
+
 import React from "react";
 import "./Projects.css";
 
 const projects = [
-  {
-    title: "Spice Route — Restaurant & Cafe Website",
-    category: "React restaurant template",
-    description:
-      "Responsive restaurant website with menu browsing, category filters, gallery and table reservation interface.",
-    tech: ["React", "React Router", "Tailwind CSS"],
-    icon: "🍽️",
-    color: "cyan",
-    demo: "https://msg-spice-route-restaurant-template.netlify.app",
-    github: "https://github.com/bittu90060/msg-spice-route-restaurant-template",
-  },
+  {title:"Spice Route — Restaurant & Cafe Website",category:"React restaurant template",description:"Responsive restaurant website with menu browsing, category filters, gallery and table reservation interface.",tech:["React","React Router","Tailwind CSS"],icon:"🍽️",color:"cyan",demo:"https://msg-spice-route-restaurant-template.netlify.app",github:"https://github.com/bittu90060/msg-spice-route-restaurant-template"},
   {
     title: "ShopEase — E-Commerce Website",
     category: "Full Stack MERN",
@@ -44,7 +35,8 @@ const projects = [
     icon: "💰",
     color: "green",
     demo: "https://expense-tracker-web-application-2.onrender.com/",
-    github: "https://github.com/bittu90060/Expense-Tracker-Web-Application",
+    github:
+      "https://github.com/bittu90060/Expense-Tracker-Web-Application",
   },
   {
     title: "Student Management System",
@@ -118,11 +110,15 @@ function Projects() {
           >
             <div className="project-card-top">
               <div className="project-icon">{project.icon}</div>
-              <span className="project-category">{project.category}</span>
+              <span className="project-category">
+                {project.category}
+              </span>
             </div>
 
             <h2>{project.title}</h2>
-            <p className="project-description">{project.description}</p>
+            <p className="project-description">
+              {project.description}
+            </p>
 
             <div className="project-tech">
               {project.tech.map((technology) => (
@@ -146,16 +142,14 @@ function Projects() {
                 </span>
               )}
 
-              {project.github && (
-                <a
-                  href={project.github}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="project-btn github-btn"
-                >
-                  GitHub ↗
-                </a>
-              )}
+              {project.github && <a
+                href={project.github}
+                target="_blank"
+                rel="noreferrer"
+                className="project-btn github-btn"
+              >
+                GitHub ↗
+              </a>}
             </div>
           </article>
         ))}
