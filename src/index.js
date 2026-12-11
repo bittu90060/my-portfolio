@@ -11,10 +11,10 @@ import Projects from "./compont/Projects";
 import Skills from "./compont/Skills";
 import Services from "./compont/Services";
 import Experience from "./compont/Experience";
+
 import DSA from "./compont/DSA";
 import "./Aurora.css";
-const resume =
-  "https://docs.google.com/document/d/1xf_OUvzzSifPp5oy8B_6Nd11DueNhOsWE3QVqH_jIk4";
+const resume = `${process.env.PUBLIC_URL}/certificates/resume.pdf`;
 const links = [
   ["/", "Home", "होम"],
   ["/about", "About", "परिचय"],
@@ -45,14 +45,12 @@ function Intro() {
             <NavLink className="primary" to="/projects">
               Explore my work ↗
             </NavLink>
-            <a href={resume + "/edit"} target="_blank" rel="noreferrer">
-              View resume
+
+            <a href={resume} target="_blank" rel="noopener noreferrer">
+              View Resume ↗
             </a>
-            <a
-              href={resume + "/export?format=pdf"}
-              target="_blank"
-              rel="noreferrer"
-            >
+
+            <a href={resume} download="Bittu_Kumar_Kushwaha_Resume.pdf">
               ↓ Download PDF
             </a>
           </div>
@@ -153,7 +151,7 @@ function Contact() {
         >
           LinkedIn ↗
         </a>
-         <a
+        <a
           href="https://www.instagram.com/bittu.kumar.509/"
           target="_blank"
           rel="noreferrer"
